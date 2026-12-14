@@ -1,0 +1,10 @@
+evidence:
+  - id: EVID-001
+    source_kind: git_tree
+    revision: 981192289784ea5cf2e7a298c5d2f8124ff570fe
+    observed_at: "2026-12-14T02:50:07+00:00"
+    observation: 1 tracked paths outside RIKB and host skill directories.
+  - id: EVID-002
+    source_file: main.tf
+    revision: 981192289784ea5cf2e7a298c5d2f8124ff570fe
+    observation: The reviewed revision includes main.tf at the root.

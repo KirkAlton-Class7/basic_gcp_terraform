@@ -1,0 +1,9 @@
+revision: 981192289784ea5cf2e7a298c5d2f8124ff570fe
+total: 1
+root_landmarks:
+  - main.tf
+file_groups:
+  - extension: .tf
+    count: 1
+    kind: Terraform
+reproduce: git ls-tree -r --name-only <revision>
